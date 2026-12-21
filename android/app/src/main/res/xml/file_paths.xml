@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- M5 PDF 分享/导出缓存 -->
+    <cache-path
+        name="exports"
+        path="exports/" />
+    <!-- 裁剪后图片分享缓存（滤镜页「分享」生成的临时全分辨率图片） -->
+    <cache-path
+        name="share"
+        path="share/" />
+    <!-- 文档页面已保存的裁剪切图（页面预览「分享」直接共享） -->
+    <files-path
+        name="scans"
+        path="scans/" />
+</paths>

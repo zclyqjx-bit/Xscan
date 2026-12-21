@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 使用平台自带 Material 主题，避免引入额外 XML 主题依赖；Compose 内部由 MaterialTheme 控制样式 -->
+    <style name="Theme.Xscan" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

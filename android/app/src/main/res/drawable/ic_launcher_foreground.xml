@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 简化版扫描图标前景：白色文档 + 扫描光线 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 文档主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 L58,26 L70,38 L70,82 L34,82 Z" />
+    <!-- 文档折角 -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M58,26 L58,38 L70,38 Z" />
+    <!-- 扫描线 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M34,56 L70,56 L70,62 L34,62 Z" />
+</vector>
